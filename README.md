@@ -183,12 +183,4 @@ catches real issues on day one.
   feed); Python and T-SQL are the calculation engines of record.
 
 ## ⚠️ Disclaimer
-
-Demo project with **seeded sample data** (3 funds, 15 securities, 30 business
-days). Not for production NAV publication — contract with your fund
-administrator / RTA / custodian before using any NAV output. The control logic,
-tolerances, SLA and escalation design are production-shaped and can be adopted
-as-is.
-
----
-*Built end-to-end with: SQL · Python · Excel/VBA · Power BI · Power Automate · Reconciliation*
+linked in- princekumar varsur
